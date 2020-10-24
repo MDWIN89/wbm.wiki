@@ -1,1 +1,1 @@
-[拜登与中共国的商业联系(中文版报告）](https://gnews-media-offload.s3.amazonaws.com/wp-content/uploads/2020/10/23135633/%E6%8B%9C%E7%99%BB%E4%B8%8E%E4%B8%AD%E5%85%B1%E5%9B%BD%E7%9A%84%E5%95%86%E4%B8%9A%E8%81%94%E7%B3%BB.pdf)
+[拜登与中共国的商业联系(中文版报告）点击打开](https://gnews-media-offload.s3.amazonaws.com/wp-content/uploads/2020/10/23135633/%E6%8B%9C%E7%99%BB%E4%B8%8E%E4%B8%AD%E5%85%B1%E5%9B%BD%E7%9A%84%E5%95%86%E4%B8%9A%E8%81%94%E7%B3%BB.pdf)
